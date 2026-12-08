@@ -1,0 +1,47 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:          # checks a newsletter pull request before you merge it
+  workflow_dispatch:     # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check data and build calendar feed
+        run: python3 scripts/build_ics.py data/deadlines.json _site/deadlines.ics
+
+      - name: Assemble site
+        run: |
+          cp index.html _site/
+          mkdir -p _site/data
+          cp data/deadlines.json _site/data/
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

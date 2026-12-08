@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DENeB Deadlines · Jobs & calls in development economics</title>
+<meta name="description" content="Upcoming application and submission deadlines from the weekly Development Economics Network Berlin (DENeB) newsletter.">
+<style>
+  :root {
+    --bg: #f7f5f0; --card: #ffffff; --ink: #1d2327; --muted: #5f6b73; --line: #e3dfd6;
+    --accent: #1f5f5b; --accent-soft: #e2efed; --urgent: #b4442c; --urgent-soft: #fbe9e4;
+    --soon: #9a6a00; --soon-soft: #fbf1d9; --past: #8a9399;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181a; --card: #1c2225; --ink: #e8ecee; --muted: #9aa6ad; --line: #2c3539;
+      --accent: #7cc4bc; --accent-soft: #1e3432; --urgent: #f08a73; --urgent-soft: #3a2420;
+      --soon: #e3b54f; --soon-soft: #362d17; --past: #6f7a80;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+  header h1 { font-family: Georgia, "Iowan Old Style", serif; font-weight: 600; font-size: 2.1rem; margin: 0 0 6px; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); max-width: 680px; }
+  .meta { font-size: .85rem; color: var(--muted); margin-top: 10px; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 28px 0 16px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; background: var(--card); padding: 3px; }
+  .seg button {
+    border: 0; background: transparent; color: var(--muted); font: inherit; font-size: .9rem;
+    padding: 6px 14px; border-radius: 999px; cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--card); }
+  input[type="search"] {
+    flex: 1 1 220px; min-width: 0; font: inherit; font-size: .95rem; padding: 8px 14px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink);
+  }
+  label.toggle { font-size: .9rem; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .cal { margin-left: auto; display: flex; gap: 8px; }
+  .btn {
+    display: inline-block; text-decoration: none; font-size: .9rem; padding: 7px 14px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent); background: var(--card); white-space: nowrap;
+  }
+  .btn.primary { background: var(--accent); color: var(--card); }
+
+  .list { display: grid; gap: 10px; }
+  .row {
+    display: grid; grid-template-columns: 128px 1fr 220px 90px; gap: 18px; align-items: center;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px;
+  }
+  .row.past { opacity: .6; }
+  .when .date { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 999px; margin-top: 4px; background: var(--accent-soft); color: var(--accent); }
+  .badge.urgent { background: var(--urgent-soft); color: var(--urgent); }
+  .badge.soon { background: var(--soon-soft); color: var(--soon); }
+  .badge.past { background: transparent; color: var(--past); border: 1px solid var(--line); }
+  .what .type { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .what .title { font-weight: 600; margin: 2px 0; }
+  .what .org { color: var(--muted); font-size: .9rem; }
+  .where { font-size: .9rem; color: var(--muted); }
+  .where strong { color: var(--ink); font-weight: 500; display: block; }
+  .go { text-align: right; }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
+  footer p { margin: 6px 0; }
+
+  @media (max-width: 760px) {
+    .row { grid-template-columns: 1fr auto; gap: 8px 14px; }
+    .when { grid-column: 1 / -1; display: flex; gap: 10px; align-items: baseline; }
+    .when .badge { margin: 0; }
+    .what { grid-column: 1 / -1; }
+    .where { grid-column: 1 / 2; }
+    .go { align-self: end; }
+    .cal { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>DENeB Deadlines</h1>
+    <p>Upcoming application and submission deadlines for jobs, conferences and workshops, collected from the weekly
+      newsletter of the <a href="https://www.diw.de/de/diw_01.c.630403.de/veranstaltungen/seminar_series_on_research_in_development_economics.html">Development Economics Network Berlin (DENeB)</a>.</p>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Filter by type">
+      <button data-type="all" aria-pressed="true">All</button>
+      <button data-type="job" aria-pressed="false">Jobs</button>
+      <button data-type="conference" aria-pressed="false">Conferences &amp; workshops</button>
+    </div>
+    <input type="search" id="q" placeholder="Search title, organiser, place…" aria-label="Search">
+    <label class="toggle"><input type="checkbox" id="past"> Show past deadlines</label>
+    <div class="cal">
+      <a class="btn primary" id="subscribe" href="deadlines.ics">Subscribe to calendar</a>
+      <a class="btn" href="deadlines.ics" download>.ics</a>
+    </div>
+  </div>
+
+  <main class="list" id="list" aria-live="polite"></main>
+
+  <footer>
+    <p>Unofficial, volunteer-run summary. Titles are shortened automatically, so <strong>always check the official announcement</strong> before applying.</p>
+    <p>Spotted a mistake or missing deadline? <a id="issues" href="#">Open an issue on GitHub</a>.</p>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const state = { type: "all", q: "", past: false, items: [] };
+  const $ = (s) => document.querySelector(s);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const toDate = (iso) => { const [y, m, d] = iso.split("-").map(Number); return new Date(y, m - 1, d); };
+  const daysLeft = (iso) => Math.round((toDate(iso) - today) / 86400000);
+  const fmt = (iso) => toDate(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : null;
+
+  // Repo + calendar links derived from the GitHub Pages address
+  const host = location.hostname;
+  if (host.endsWith(".github.io")) {
+    const user = host.split(".")[0];
+    const repo = location.pathname.split("/").filter(Boolean)[0] || "";
+    $("#issues").href = `https://github.com/${user}/${repo}/issues/new`;
+  }
+  const icsUrl = new URL("deadlines.ics", location.href);
+  if (icsUrl.protocol === "https:") $("#subscribe").href = icsUrl.href.replace(/^https:/, "webcal:");
+
+  function badge(n) {
+    if (n < 0) return el("span", "badge past", "closed");
+    if (n === 0) return el("span", "badge urgent", "today");
+    if (n === 1) return el("span", "badge urgent", "tomorrow");
+    if (n <= 7) return el("span", "badge urgent", `${n} days left`);
+    if (n <= 21) return el("span", "badge soon", `${n} days left`);
+    return el("span", "badge", `${n} days left`);
+  }
+
+  function render() {
+    const list = $("#list");
+    list.replaceChildren();
+    const q = state.q.trim().toLowerCase();
+    const rows = state.items
+      .filter((i) => state.type === "all" || i.type === state.type)
+      .filter((i) => state.past || daysLeft(i.deadline) >= 0)
+      .filter((i) => !q || [i.title, i.organiser, i.location, i.event_dates].join(" ").toLowerCase().includes(q))
+      .sort((a, b) => {
+        const pa = daysLeft(a.deadline) < 0, pb = daysLeft(b.deadline) < 0;
+        if (pa !== pb) return pa ? 1 : -1;
+        return pa ? b.deadline.localeCompare(a.deadline) : a.deadline.localeCompare(b.deadline);
+      });
+
+    if (!rows.length) { list.append(el("div", "empty", "No deadlines match your filters.")); return; }
+
+    for (const i of rows) {
+      const n = daysLeft(i.deadline);
+      const row = el("article", "row" + (n < 0 ? " past" : ""));
+
+      const when = el("div", "when");
+      when.append(el("div", "date", fmt(i.deadline)), badge(n));
+
+      const what = el("div", "what");
+      what.append(el("div", "type", i.type === "job" ? "Job" : "Conference / workshop"), el("div", "title", i.title));
+      if (i.organiser) what.append(el("div", "org", i.organiser));
+
+      const where = el("div", "where");
+      if (i.location) where.append(el("strong", null, i.location));
+      if (i.event_dates) where.append(el("span", null, i.event_dates));
+
+      const go = el("div", "go");
+      const url = safeUrl(i.link);
+      if (url) {
+        const a = el("a", "btn", "Details ↗");
+        a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+        go.append(a);
+      }
+      row.append(when, what, where, go);
+      list.append(row);
+    }
+  }
+
+  document.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    state.type = b.dataset.type; render();
+  }));
+  $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+  $("#past").addEventListener("change", (e) => { state.past = e.target.checked; render(); });
+
+  fetch("data/deadlines.json", { cache: "no-cache" })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((data) => {
+      state.items = (data.items || []).filter((i) => /^\d{4}-\d{2}-\d{2}$/.test(i.deadline || ""));
+      const open = state.items.filter((i) => daysLeft(i.deadline) >= 0).length;
+      $("#meta").textContent = `${open} open deadline${open === 1 ? "" : "s"} · last updated ${data.updated ? fmt(data.updated) : "–"}`;
+      render();
+    })
+    .catch(() => { $("#list").replaceChildren(el("div", "empty", "Could not load the deadline list. Please try again later.")); });
+})();
+</script>
+</body>
+</html>

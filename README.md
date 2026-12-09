@@ -46,5 +46,6 @@ Each entry looks like this:
 ```
 
 `type` is `job` or `conference`; `deadline` is `YYYY-MM-DD`; `id` must be unique.
+Optional: `"audience": "early-career"` marks events for PhD students / early-career researchers (left out when the announcement doesn't say).
 
 Setup instructions for maintainers: [SETUP.md](SETUP.md).

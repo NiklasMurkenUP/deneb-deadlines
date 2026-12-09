@@ -63,6 +63,7 @@
     },
     {
       "type": "conference",
+      "audience": "early-career",
       "title": "CESifo Junior Workshop on Energy and Climate Economics",
       "organiser": "CESifo",
       "location": "Munich",
@@ -99,6 +100,7 @@
     },
     {
       "type": "conference",
+      "audience": "early-career",
       "title": "Workshop for Early-Career Researchers in Environmental and Resource Economics",
       "organiser": "Standing Field Committee on Environmental and Resource Economics of the German Economic Association (AURÖ)",
       "location": "",

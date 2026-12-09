@@ -206,8 +206,15 @@ function parseItem(raw, type) {
   title = title.replace(/^"([^"]+)"/, "$1").trim();
   title = title.charAt(0).toUpperCase() + title.slice(1);
 
+  // Conferences aimed at PhD students / early-career researchers (keyword-based;
+  // blank means the newsletter doesn't say, not that it is open to all)
+  const audience = type === "conference" &&
+    /\b(junior|early[- ]career|ph\.?\s?d|doctoral|graduate students?|young (?:researchers|economists|scholars)|job market (?:candidates|papers?))\b/i.test(text)
+    ? "early-career" : "";
+
   return {
     type,
+    ...(audience ? { audience } : {}),
     title: title.slice(0, 160),
     organiser: organiser.slice(0, 120),
     location: location.slice(0, 120),

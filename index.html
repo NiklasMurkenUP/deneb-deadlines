@@ -62,6 +62,7 @@
   .what .type { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
   .what .title { font-weight: 600; margin: 2px 0; }
   .what .org { color: var(--muted); font-size: .9rem; }
+  .tag { display: inline-block; font-size: .72rem; padding: 1px 8px; margin-left: 8px; border-radius: 999px; background: var(--soon-soft); color: var(--soon); text-transform: none; letter-spacing: 0; }
   .where { font-size: .9rem; color: var(--muted); }
   .where strong { color: var(--ink); font-weight: 500; display: block; }
   .go { text-align: right; }
@@ -97,6 +98,7 @@
       <button data-type="conference" aria-pressed="false">Conferences &amp; workshops</button>
     </div>
     <input type="search" id="q" placeholder="Search title, organiser, place…" aria-label="Search">
+    <label class="toggle"><input type="checkbox" id="early"> Early-career only</label>
     <label class="toggle"><input type="checkbox" id="past"> Show past deadlines</label>
     <div class="cal">
       <a class="btn primary" id="subscribe" href="deadlines.ics">Subscribe to calendar</a>
@@ -114,7 +116,7 @@
 
 <script>
 (() => {
-  const state = { type: "all", q: "", past: false, items: [] };
+  const state = { type: "all", q: "", past: false, early: false, items: [] };
   const $ = (s) => document.querySelector(s);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -150,6 +152,7 @@
     const rows = state.items
       .filter((i) => state.type === "all" || i.type === state.type)
       .filter((i) => state.past || daysLeft(i.deadline) >= 0)
+      .filter((i) => !state.early || i.audience === "early-career")
       .filter((i) => !q || [i.title, i.organiser, i.location, i.event_dates].join(" ").toLowerCase().includes(q))
       .sort((a, b) => {
         const pa = daysLeft(a.deadline) < 0, pb = daysLeft(b.deadline) < 0;
@@ -167,7 +170,9 @@
       when.append(el("div", "date", fmt(i.deadline)), badge(n));
 
       const what = el("div", "what");
-      what.append(el("div", "type", i.type === "job" ? "Job" : "Conference / workshop"), el("div", "title", i.title));
+      const type = el("div", "type", i.type === "job" ? "Job" : "Conference / workshop");
+      if (i.audience === "early-career") type.append(el("span", "tag", "PhD / early-career"));
+      what.append(type, el("div", "title", i.title));
       if (i.organiser) what.append(el("div", "org", i.organiser));
 
       const where = el("div", "where");
@@ -192,6 +197,7 @@
   }));
   $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
   $("#past").addEventListener("change", (e) => { state.past = e.target.checked; render(); });
+  $("#early").addEventListener("change", (e) => { state.early = e.target.checked; render(); });
 
   fetch("data/deadlines.json", { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })

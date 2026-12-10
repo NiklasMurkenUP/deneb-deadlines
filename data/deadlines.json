@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "type": "job",
+      "title": "Postdoctoral Researcher in Political Economy",
+      "organiser": "Saarland University",
+      "location": "",
+      "event_dates": "",
+      "deadline": "2026-11-15",
+      "link": "https://www.uni-saarland.de/fileadmin/upload/verwaltung/stellen/Wissenschaftler/W2927.pdf",
+      "id": "saarland-university-postdoctoral-researcher-in-political-economy-2026-11-15",
+      "source": "DENeB newsletter 2026-11-12",
+      "added": "2026-12-10"
+    },
+    {
+      "type": "job",
+      "title": "Research Manager",
+      "organiser": "University of Oxford",
+      "location": "",
+      "event_dates": "",
+      "deadline": "2026-11-23",
+      "link": "https://www.wwhge.org/vacancies/research-manager/",
+      "id": "university-of-oxford-research-manager-2026-11-23",
+      "source": "DENeB newsletter 2026-11-20",
+      "added": "2026-12-10"
+    },
+    {
+      "type": "job",
+      "title": "Subject Specialist/Data Analyst for Business Cycles and Surveys at the ifo Center for Macroeconomics and Surveys",
+      "organiser": "ifo Institute",
+      "location": "",
+      "event_dates": "",
+      "deadline": "2026-11-29",
+      "link": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/fachreferentindatenanalystin-wmd-fuer-konjunktur-und-befragungen-fuer-den-bereich-ifo-zentrum-fuer-makrooekonomik-und-befragungen",
+      "id": "ifo-institute-subject-specialist-data-analyst-for-business-cycles-and--2026-11-29",
+      "source": "DENeB newsletter 2026-11-20",
+      "added": "2026-12-10"
+    },
     {
       "type": "conference",
       "title": "Agricultural Economics Society Annual Conference",
@@ -50,6 +86,18 @@
       "added": "2026-12-08"
     },
     {
+      "type": "conference",
+      "title": "The Empirical Analysis of Political Institutions and Conflict (EPIC)",
+      "organiser": "",
+      "location": "Göttingen, Germany",
+      "event_dates": "April 15–16, 2027",
+      "deadline": "2026-12-11",
+      "link": "https://www.ips.mpg.de/3884/political-institutions-conflict",
+      "id": "1st-annual-workshop-the-empirical-analysis-of-political-institutions-a-2026-12-11",
+      "source": "DENeB newsletter 2026-11-20",
+      "added": "2026-12-10"
+    },
+    {
       "type": "job",
       "title": "Funded PhD position on the sustainability and market readiness of stingless beekeeping in Tanzania",
       "organiser": "University of Bristol",
@@ -73,6 +121,43 @@
       "id": "cesifo-cesifo-junior-workshop-on-energy-and-climate-economics-2026-12-14",
       "source": "DENeB newsletter 2026-11-27",
       "added": "2026-12-08"
+    },
+    {
+      "type": "conference",
+      "audience": "early-career",
+      "title": "13th Early-Career Behavioral Economics Conference (ECBE)",
+      "organiser": "",
+      "location": "Zürich",
+      "event_dates": "June 22–23, 2027",
+      "deadline": "2026-12-15",
+      "link": "https://sites.google.com/site/ecbeconference/call",
+      "id": "13th-early-career-behavioral-economics-conference-ecbe-2026-12-15",
+      "source": "DENeB newsletter 2026-11-20",
+      "added": "2026-12-10"
+    },
+    {
+      "type": "job",
+      "title": "Postdoctoral Research Fellow",
+      "organiser": "German Institute for Global and Area Studies (GIGA) in Hamburg",
+      "location": "",
+      "event_dates": "",
+      "deadline": "2026-12-21",
+      "link": "https://www.giga-hamburg.de/en/career/postdoctoral-research-fellow-m-f-d-science-diplomacy-peace-and-conflict-studies-middle-east-studies-palestinian-territories-mena-region?id=2876000",
+      "id": "german-institute-for-global-and-area-studies-giga-in-hamburg-postdocto-2026-12-21",
+      "source": "DENeB newsletter 2026-11-20",
+      "added": "2026-12-10"
+    },
+    {
+      "type": "conference",
+      "title": "Dutch Development Economics Workshop and Conference of the EDEG",
+      "organiser": "Dutch Development Economics Network (DDE) and the European Development Economics Group (EDEG)",
+      "location": "Wageningen University, Netherlands",
+      "event_dates": "April 22–23, 2027",
+      "deadline": "2026-12-22",
+      "link": "https://forms.gle/WK913ycRRnY5JG9J9",
+      "id": "dutch-development-economics-network-dde-and-the-european-development-e-2026-12-22",
+      "source": "DENeB newsletter 2026-11-12",
+      "added": "2026-12-10"
     },
     {
       "type": "job",

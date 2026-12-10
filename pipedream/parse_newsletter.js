@@ -192,10 +192,12 @@ function parseItem(raw, type) {
       title = tidy(namedEvent);
       const of = title.match(/^(.*?)\s+of the\s+([^,]+)$/i);
       if (of) { title = of[1]; organiser = of[2]; }
-    } else if (/^its\s+/i.test(phrase)) {
-      const own = phrase.replace(/^its\s+/i, "");
-      // "its “Named Workshop”" -> just the name; "its Annual Conference" -> "Society Annual Conference"
-      title = own.startsWith('"') ? own : `${tidy(organiser)} ${own}`;
+    } else if (/^(?:its|their)\s+/i.test(phrase)) {
+      const own = phrase.replace(/^(?:its|their)\s+/i, "");
+      // "its “Named Workshop”" / "their joint conference “Name”" -> just the name;
+      // "its Annual Conference" -> "Society Annual Conference"
+      const quoted = own.match(/"([^"]+)"/);
+      title = quoted ? quoted[1] : `${tidy(organiser)} ${own}`;
     } else {
       title = stripArticle(phrase);
     }

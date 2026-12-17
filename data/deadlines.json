@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "items": [
     {
       "type": "job",
@@ -198,6 +198,19 @@
     },
     {
       "type": "conference",
+      "audience": "early-career",
+      "title": "Berlin Economics Summer Academy 2027 (visiting program)",
+      "organiser": "",
+      "location": "Berlin",
+      "event_dates": "",
+      "deadline": "2027-01-10",
+      "link": "https://berlinschoolofeconomics.de/fileadmin/user_upload/Documents/BESA_2027_Call_for_Applications.pdf",
+      "id": "berlin-economics-summer-academy-2027-offers-a-visiting-program-2027-01-10",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "type": "conference",
       "title": "Catalan Economic Society Congress",
       "organiser": "Catalan Economic Society",
       "location": "Barcelona",
@@ -219,6 +232,30 @@
       "id": "international-association-of-agricultural-economists-international-con-2027-01-15",
       "source": "DENeB newsletter 2026-11-27",
       "added": "2026-12-08"
+    },
+    {
+      "type": "conference",
+      "title": "Workshop on the Political Economy of Development (LESE 2027)",
+      "organiser": "KU Leuven",
+      "location": "Leuven, Belgium",
+      "event_dates": "May 24–25, 2027",
+      "deadline": "2027-01-15",
+      "link": "https://feb.kuleuven.be/drc/Economics/research/lese-call/2027/leuven-summer-event-2027-call-for-papers-political-economy-of-development",
+      "id": "workshop-on-the-political-economy-of-development-2027-01-15",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "type": "job",
+      "title": "Tenure-track Assistant Professor in Economics",
+      "organiser": "Utrecht University School of Economics",
+      "location": "",
+      "event_dates": "",
+      "deadline": "2027-01-16",
+      "link": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/assistant-professor-in-economics-tenure-track",
+      "id": "utrecht-university-school-of-economics-tenure-track-assistant-professo-2027-01-16",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
     },
     {
       "type": "conference",
@@ -281,6 +318,67 @@
       "added": "2026-12-08"
     },
     {
+      "type": "job",
+      "title": "Postdoctoral Research Associate in the CLICCS project \"Climate Policy Formation\"",
+      "organiser": "University of Hamburg",
+      "location": "",
+      "event_dates": "",
+      "deadline": "2027-01-31",
+      "link": "https://www.uni-hamburg.de/stellenangebote/ausschreibung.html?jobID=3b3d15da5deeb6d33f6a81e52919f75e68251840",
+      "id": "university-of-hamburg-postdoctoral-research-associate-in-the-cliccs-pr-2027-01-31",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "type": "conference",
+      "title": "ThReD-CEPR Development Economics Summer Conference",
+      "organiser": "",
+      "location": "London, United Kingdom",
+      "event_dates": "June 17–18, 2027",
+      "deadline": "2027-01-31",
+      "link": "https://cepr.org/events/thred-cepr-development-economics-summer-conference-2027",
+      "id": "thred-cepr-development-economics-summer-conference-2027-01-31",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "type": "job",
+      "title": "Two PhD positions in the research project BAMBOOST",
+      "organiser": "University of Vienna",
+      "location": "",
+      "event_dates": "",
+      "deadline": "2027-01-31",
+      "link": "https://forms.gle/GkEH1dCXpAmmonVy5",
+      "id": "university-of-vienna-two-phd-positions-in-the-research-project-bamboos-2027-01-31",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "type": "conference",
+      "audience": "early-career",
+      "title": "18th Interdisciplinary PhD Workshop in Sustainable Development",
+      "organiser": "",
+      "location": "New York City, USA",
+      "event_dates": "April 2–3, 2027",
+      "deadline": "2027-02-01",
+      "link": "https://blogs.cuit.columbia.edu/sdds/ipwsd/",
+      "id": "18th-interdisciplinary-phd-workshop-in-sustainable-development-2027-02-01",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "type": "conference",
+      "title": "Workshop \"Climate Change Adaptation in Developing Countries\"",
+      "organiser": "",
+      "location": "Stuttgart, Germany",
+      "event_dates": "May 6–7, 2027",
+      "deadline": "2027-02-15",
+      "link": "https://climate-adaptation-2027.github.io/",
+      "id": "workshop-climate-change-adaptation-in-developing-countries-2027-02-15",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
       "type": "conference",
       "title": "ECINEQ Conference",
       "organiser": "UNU-WIDER and the Society for the Study of Economic Inequality (ECINEQ)",
@@ -291,6 +389,18 @@
       "id": "unu-wider-and-the-society-for-the-study-of-economic-inequality-ecineq--2027-02-20",
       "source": "DENeB newsletter 2026-11-27",
       "added": "2026-12-08"
+    },
+    {
+      "type": "conference",
+      "title": "SITES Annual Conference",
+      "organiser": "",
+      "location": "Verona, Italy",
+      "event_dates": "September 6–7, 2027",
+      "deadline": "2027-04-30",
+      "link": "https://www.sitesideas.org/sites-annual-conference-2027",
+      "id": "sites-annual-conference-2027-04-30",
+      "source": "DENeB newsletter 2026-12-17",
+      "added": "2026-12-17"
     }
   ]
 }
